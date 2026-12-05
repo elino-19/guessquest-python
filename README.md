@@ -67,6 +67,26 @@ The application is organised into four main classes:
 6. Complete all six questions or until your attempts run out.
 7. View your final score and leaderboard ranking.
 
+
+## 📸 Application Screenshots
+
+### Welcome Screen
+
+![Welcome Screen](screenshots/welcome.png)
+
+### Gameplay
+
+![Gameplay](screenshots/gameplay.png)
+
+### Leaderboard
+
+![Leaderboard](screenshots/leaderboard.png)
+
+### Final Results
+
+![Final Results](screenshots/results.png)
+
+
 ## 🔧 Installation and Setup
 
 ### Prerequisites
