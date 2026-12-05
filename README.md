@@ -72,19 +72,19 @@ The application is organised into four main classes:
 
 ### Welcome Screen
 
-![Welcome Screen](screenshots/welcome.png)
+![Welcome Screen](screenshot/welcome.png)
 
 ### Gameplay
 
-![Gameplay](screenshots/gameplay.png)
+![Gameplay](screenshot/gameplay.png)
 
 ### Leaderboard
 
-![Leaderboard](screenshots/leaderboard.png)
+![Leaderboard](screenshot/leaderboard.png)
 
 ### Final Results
 
-![Final Results](screenshots/results.png)
+![Final Results](screenshot/results.png)
 
 
 ## 🔧 Installation and Setup
